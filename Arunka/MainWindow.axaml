@@ -1,0 +1,26 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:vm="clr-namespace:Arunka.ViewModels"
+        xmlns:local="clr-namespace:Arunka"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Arunka.MainWindow"
+        Title="Arunka">
+    <Window.Resources>
+        <local:InverseBooleanConverter x:Key="InverseBooleanConverter" />
+    </Window.Resources>
+    <Window.DataContext>
+        <vm:MainWindowViewModel />
+    </Window.DataContext>
+    <StackPanel Margin="20" Spacing="10">
+        <TextBlock Text="Arunka Game Navigation" FontSize="24"/>
+        <StackPanel Orientation="Horizontal" Spacing="10">
+            <Button Content="Wyvern Hell" Command="{Binding WyvernHellCommand}" IsEnabled="{Binding IsNavigating, Converter={StaticResource InverseBooleanConverter}}" Width="120"/>
+            <Button Content="Golem Hell" Command="{Binding GolemHellCommand}" IsEnabled="{Binding IsNavigating, Converter={StaticResource InverseBooleanConverter}}" Width="120"/>
+            <Button Content="Banshee Hell" Command="{Binding BansheeHellCommand}" IsEnabled="{Binding IsNavigating, Converter={StaticResource InverseBooleanConverter}}" Width="120"/>
+        </StackPanel>
+        <TextBlock Text="Status:" FontWeight="Bold"/>
+        <TextBox Text="{Binding Status}" IsReadOnly="True" Height="100"/>
+    </StackPanel>
+</Window>

@@ -1,0 +1,53 @@
+{
+    "Initial": [
+        {
+            "ActionType": "wait",
+            "TemplatePath": "templates/main_menu.png",
+            "Threshold": 0.8,
+            "TimeoutSeconds": 30,
+            "NextState": "MainMenu"
+        }
+    ],
+    "MainMenu": [
+        {
+            "ActionType": "click",
+            "TemplatePath": "templates/battle_button.png",
+            "Threshold": 0.8,
+            "NextState": "BattleMenu",
+            "ErrorState": "Error"
+        }
+    ],
+    "BattleMenu": [
+        {
+            "ActionType": "click",
+            "TemplatePath": "templates/hunt_card.png",
+            "Threshold": 0.8,
+            "NextState": "HuntMenu",
+            "ErrorState": "Error"
+        }
+    ],
+    "HuntMenu": [
+        {
+            "ActionType": "swipe",
+            "StartX": 1000, "StartY": 400, "EndX": 200, "EndY": 400, "Duration": 500
+        },
+        {
+            "ActionType": "click",
+            "TemplatePath": "templates/wyvern_hunt.png",
+            "Threshold": 0.8,
+            "NextState": "HuntDetail",
+            "ErrorState": "Error"
+        }
+    ],
+    "HuntDetail": [
+        {
+            "ActionType": "click",
+            "TemplatePath": "templates/hunt_hell.png",
+            "Threshold": 0.8,
+            "NextState": "Completed",
+            "ErrorState": "Error"
+        }
+    ],
+    "Completed": [],
+    "Error": []
+} 

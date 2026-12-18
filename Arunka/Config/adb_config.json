@@ -1,0 +1,23 @@
+{
+    "AdbSettings": {
+        "DefaultPort": "5555",
+        "Host": "127.0.0.1",
+        "ConnectionTimeout": 5000,
+        "BlueStacksPaths": {
+            "Nougat32": "C:\\Program Files\\BlueStacks_nxt\\HD-Adb.exe",
+            "Nougat64": "C:\\Program Files\\BlueStacks_nxt\\HD-Adb.exe",
+            "Pie64": "C:\\Program Files\\BlueStacks_nxt\\HD-Adb.exe"
+        },
+        "DefaultEmulator": "Nougat64",
+        "ScreenshotSettings": {
+            "Format": "png",
+            "Quality": 100,
+            "CompressionLevel": 0
+        },
+        "InputSettings": {
+            "DefaultSwipeDuration": 300,
+            "DefaultTapDuration": 50,
+            "DefaultWaitBetweenActions": 1000
+        }
+    }
+} 
